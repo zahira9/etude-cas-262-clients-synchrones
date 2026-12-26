@@ -1,0 +1,5 @@
+node_modules/
+comparaison/target/
+*.log
+.idea/
+.DS_Store
